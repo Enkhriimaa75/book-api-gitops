@@ -7,4 +7,4 @@ resources:
 images:
   - name: book-api
     newName: enkhriimaa/book-api
-    newTag: "39f4e6d"
+    newTag: "c5839a0"
